@@ -271,4 +271,4 @@ For support, please:
 
 ---
 
-Made with ❤️ for educators and learners worldwide
+
